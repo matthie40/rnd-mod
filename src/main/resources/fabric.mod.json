@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "rnd",
+	"version": "${version}",
+	"name": "rnd",
+	"description": "Quality of life changes mod.",
+	"authors": [
+		"Matthieu"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/rnd/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.matt.rnd.Rnd"
+		],
+		"fabric-datagen": [
+			"net.matt.rnd.RndDataGenerator"
+		],
+		"client": [
+			"net.matt.rnd.RndClient"
+		]
+	},
+	"mixins": [
+		"rnd.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
