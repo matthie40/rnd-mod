@@ -7,5 +7,6 @@
   "item.rnd.wet_leaves" : "Wet Leaves",
   "item.rnd.wet_mixture" : "Wet Mixture",
   "item.rnd.raw_cocaine": "Raw Cocaine",
-  "item.rnd.filter" : "Filter"
+  "item.rnd.filter" : "Filter",
+  "block.rnd.cocaine_brick": "Cocaine Brick"
 }
