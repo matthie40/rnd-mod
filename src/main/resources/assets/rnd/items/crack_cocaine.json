@@ -1,0 +1,10 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "rnd:item/crack_cocaine"
+  },
+  "properties": {
+    "hand_animation_on_swap": false,
+    "oversized_in_gui": false
+  }
+}
